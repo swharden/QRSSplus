@@ -1,7 +1,7 @@
 #ID,callsign,title,name,location,website,file
 AA7US,AA7US,Variable band,John,QTH and state varies,http://www.qsl.net/aa7us/,http://www.qsl.net/aa7us/hf3.jpg
 # AJ4VD,AJ4VD,30m,Scott,"Gainesville, FL, USA",https://swharden.com/software/Fhttps://github.com/swharden/QRSSplus/edit/master/grabbers.csvSKview/,https://swharden.com/dev/grabber/latest.png
-DJ5AM-40m,DJ5AM,40m,Stefan,Dresden,https://www.dj5am.de/qrsschallenge.html,https://www.dj5am.de/qrss/GrabberDJ5AM.jpg
+DJ5AM-40m,DJ5AM,40m,Steffen,Dresden,https://www.dj5am.de/qrsschallenge.html,https://www.dj5am.de/qrss/GrabberDJ5AM.jpg
 DJ5CW-10m,DJ5CW,10m,Fabian,Munich,https://fkurz.net/ham/qrss/10m,https://fkurz.net/ham/qrss/10m.png
 DF6NM-2200m,DF6NM,2200m,Markus,Germany,https://df6nm.de/grabber/Grabber.htm,http://df6nm.de/grabber/testTA.jpg
 DK7FC-2200m,DK7FC,2200m,Stefan,Germany,https://dk7fc.info,https://dk7fc.info/pub/bilder/RU60.jpg
